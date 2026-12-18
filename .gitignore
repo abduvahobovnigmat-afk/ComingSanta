@@ -1,0 +1,15 @@
+# Unreal Engine - avtomatik yaratiladigan papkalar (GitHub'ga kerak emas)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.xcworkspace
+__pycache__/
+*.pyc
